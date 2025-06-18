@@ -1,4 +1,4 @@
-import { Meteors } from "@/components/ui/meteors";
+
 import { SignUp } from "@clerk/nextjs";
 import Image from "next/image";
 
